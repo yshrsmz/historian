@@ -18,7 +18,7 @@ outputs:
 runs:
   using: 'composite'
   steps:
-    - uses: yshrsmz/action-mise-values@6aeaf30561756fec5cc545d36ceb1d2dfa00c9e1 # v0.3.2
+    - uses: yshrsmz/action-mise-values@694e90183faa851e3adcdc733af9491ea7eac487 # v0.3.3
       id: mise
 
     - name: 'format value for actions/setup-java'
@@ -45,7 +45,7 @@ runs:
         echo "Java distribution: $DISTRIBUTION"
         echo "Java version: $VERSION"
 
-    - uses: actions/setup-java@b843ebf9b913146b38da2eaa7aeddf76074ae1ad # v6.1.0
+    - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
       with:
         distribution: ${{ steps.java.outputs.distribution }}
         java-version: ${{ steps.java.outputs.version }}
@@ -55,7 +55,7 @@ runs:
       run: mkdir -p ~/.gradle && cp .github/ci-gradle.properties ~/.gradle/gradle.properties
 
     - name: Setup Gradle
-      uses: gradle/actions/setup-gradle@3f5f9adaf7d9fecd50b5935e54106014257a94e6 # v6.4.0
+      uses: gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c # v6.4.1
       with:
         validate-wrappers: true
         cache-cleanup: on-success
