@@ -5,6 +5,14 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.6.4](https://github.com/yshrsmz/historian/compare/historian-v0.6.3...historian-v0.6.4) (2026-12-17)
+
+
+### Bug Fixes
+
+* **deps:** update dependency org.jetbrains.kotlin.android to v2.5.0 ([#121](https://github.com/yshrsmz/historian/issues/121)) ([6b45ab9](https://github.com/yshrsmz/historian/commit/6b45ab9099b1432ce9730d9d80f9ba1a39bd020f))
+* **deps:** update dependency org.robolectric:robolectric to v4.18.1 ([#115](https://github.com/yshrsmz/historian/issues/115)) ([90725b4](https://github.com/yshrsmz/historian/commit/90725b4e6a19555fe112909e9f1b5e009c06856a))
+
 ## [0.6.3](https://github.com/yshrsmz/historian/compare/historian-v0.6.2...historian-v0.6.3) (2026-10-26)
 
 
