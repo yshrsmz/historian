@@ -32,7 +32,6 @@ Run `git status` to confirm there are changes to review
 
 If relevant to the changes, read project-specific documentation:
 - `CLAUDE.md` - Project overview and build commands
-- Serena memories (if available) - Architecture and conventions
 
 ### Step 3: Gather Current Context
 
