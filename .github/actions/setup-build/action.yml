@@ -18,7 +18,7 @@ outputs:
 runs:
   using: 'composite'
   steps:
-    - uses: yshrsmz/action-mise-values@694e90183faa851e3adcdc733af9491ea7eac487 # v0.3.3
+    - uses: yshrsmz/action-mise-values@f82c7e192b637e0d7a17921bde154f108310dca1 # v0.3.4
       id: mise
 
     - name: 'format value for actions/setup-java'
@@ -55,7 +55,7 @@ runs:
       run: mkdir -p ~/.gradle && cp .github/ci-gradle.properties ~/.gradle/gradle.properties
 
     - name: Setup Gradle
-      uses: gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c # v6.4.1
+      uses: gradle/actions/setup-gradle@e8fca55a592a1b6a1217db26eec54c8faaf5aceb # v6.5.0
       with:
         validate-wrappers: true
         cache-cleanup: on-success
